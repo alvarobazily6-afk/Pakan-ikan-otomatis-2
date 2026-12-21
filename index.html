@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Proyek IoT | Pakan Ikan Otomatis</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="brand">⚙️ PROYEK IoT</div>
+        <div class="nav-links">
+          <a href="#deskripsi">Deskripsi</a>
+          <a href="#prinsip">Prinsip Kerja</a>
+          <a href="#alat">Alat & Bahan</a>
+          <a href="#langkah">Pembuatan</a>
+          <a href="#wiring">Wiring</a>
+          <a href="#coding">Coding</a>
+          <a href="#hasil">Hasil</a>
+          <a href="#anggota">Anggota</a>
+        </div>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="eyebrow">DOKUMENTASI PROYEK TEKNOLOGI</span>
+      <h1>Pakan Ikan Otomatis Berbasis ESP32</h1>
+      <p>
+        Sistem pemberi pakan ikan yang dapat dikendalikan secara manual melalui
+        aplikasi Blynk dan dijalankan secara otomatis sesuai jadwal.
+      </p>
+      <a class="button" href="#deskripsi">Lihat Dokumentasi ↓</a>
+    </section>
+
+    <main>
+      <section id="deskripsi">
+        <span class="number">01 / PENGENALAN</span>
+        <h2>Deskripsi Proyek</h2>
+        <p>
+          Proyek pakan ikan otomatis merupakan perangkat berbasis Internet of
+          Things (IoT) yang dirancang untuk membantu proses pemberian pakan
+          ikan. Sistem menggunakan ESP32 sebagai pengendali utama dan motor
+          servo untuk menggerakkan pintu keluarnya pakan.
+        </p>
+        <p>
+          Pengguna dapat memberikan pakan secara manual melalui aplikasi Blynk
+          atau menggunakan mode otomatis sesuai jadwal yang telah diatur.
+        </p>
+      </section>
+
+      <section id="prinsip">
+        <span class="number">02 / CARA KERJA</span>
+        <h2>Prinsip Kerja</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>1. ESP32</h3>
+            <p>
+              Menjadi pusat kendali dan menghubungkan sistem ke jaringan Wi-Fi.
+            </p>
+          </article>
+          <article class="card">
+            <h3>2. Aplikasi Blynk</h3>
+            <p>Mengirim perintah manual dan pengaturan jadwal dari ponsel.</p>
+          </article>
+          <article class="card">
+            <h3>3. Motor Servo</h3>
+            <p>Bergerak untuk membuka dan menutup jalur keluarnya pakan.</p>
+          </article>
+          <article class="card">
+            <h3>4. Pakan Keluar</h3>
+            <p>Pakan jatuh ke wadah atau kolam ikan sesuai perintah sistem.</p>
+          </article>
+        </div>
+        <p class="note">
+          Catatan: Gerakan servo, sudut putaran, dan jadwal pemberian pakan
+          disesuaikan dengan program yang digunakan.
+        </p>
+      </section>
+
+      <section id="alat">
+        <span class="number">03 / PERLENGKAPAN</span>
+        <h2>Alat dan Bahan</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>ESP32 30 Pin</h3>
+            <p>Pengendali utama proyek.</p>
+          </article>
+          <article class="card">
+            <h3>Servo SG90</h3>
+            <p>Penggerak mekanisme keluarnya pakan.</p>
+          </article>
+          <article class="card">
+            <h3>Breadboard</h3>
+            <p>Tempat menghubungkan komponen.</p>
+          </article>
+          <article class="card">
+            <h3>Kabel Jumper</h3>
+            <p>Menghubungkan pin antar-komponen.</p>
+          </article>
+          <article class="card">
+            <h3>Wadah Plastik</h3>
+            <p>Tempat penyimpanan atau penampung pakan.</p>
+          </article>
+          <article class="card">
+            <h3>Ponsel dan Wi-Fi</h3>
+            <p>Untuk mengakses aplikasi Blynk.</p>
+          </article>
+          <article class="card">
+            <h3>Kabel USB dan Sumber Daya</h3>
+            <p>
+              Untuk menyalakan ESP32 dan komponen sesuai kebutuhan tegangannya.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Laptop/PC</h3>
+            <p>Untuk menulis dan mengunggah program.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="langkah">
+        <span class="number">04 / PROSES</span>
+        <h2>Langkah Pembuatan</h2>
+        <ol class="steps">
+          <li>Siapkan seluruh alat dan bahan yang diperlukan.</li>
+          <li>
+            Rancang wadah pakan menggunakan wadah plastik agar pakan dapat
+            keluar melalui lubang pengeluaran.
+          </li>
+          <li>Pasang motor servo pada mekanisme penutup lubang pakan.</li>
+          <li>
+            Hubungkan ESP32 dengan motor servo menggunakan kabel jumper sesuai
+            rangkaian yang telah diuji.
+          </li>
+          <li>Buat program menggunakan Arduino IDE.</li>
+          <li>Atur perangkat dan tombol kontrol pada aplikasi Blynk.</li>
+          <li>
+            Unggah program ke ESP32, lalu lakukan pengujian mode manual dan
+            otomatis.
+          </li>
+          <li>
+            Periksa gerakan servo dan aliran pakan. Sesuaikan mekanisme jika
+            diperlukan.
+          </li>
+        </ol>
+      </section>
+
+      <section id="wiring">
+        <span class="number">05 / PERANGKAIAN</span>
+        <h2>Wiring / Gambar Rangkaian</h2>
+        <p>
+          Bagian ini digunakan untuk menampilkan gambar rangkaian ESP32 dengan
+          servo SG90.
+        </p>
+        <div class="gallery-item">
+          <img
+            src="img/wiring.jpeg"
+            style="width: 330px; height: 402px"
+            alt="Hasil Proyek IoT"
+          />
+          <h3>wiring</h3>
+          <p>Dokumentasi alat pakan ikan otomatis.</p>
+        </div>
+        <p class="note">
+          Pastikan sambungan VCC, GND, dan kabel sinyal servo mengikuti pin pada
+          rangkaian asli.
+        </p>
+      </section>
+
+      <section id="coding">
+        <span class="number">06 / PEMROGRAMAN</span>
+        <h2>Coding / Program</h2>
+        <p>
+          Program dibuat menggunakan Arduino IDE untuk mengatur koneksi Wi-Fi,
+          komunikasi dengan Blynk, serta gerakan servo.
+        </p>
+        <pre
+          class="code"
+        ><code>// #define BLYNK_TEMPLATE_ID "ISI_TEMPLATE_ID"
+#define BLYNK_TEMPLATE_NAME "Automatic Fish Feeder"
+#define BLYNK_AUTH_TOKEN "ISI_AUTH_TOKEN"
+
+#include <WiFi.h>
+#include <BlynkSimpleEsp32.h>
+#include <ESP32Servo.h>
+#include <time.h>
+#include <Preferences.h>
+
+// WIFI
+char ssid[] = Miskin minta hotspot ;
+char pass[] = 87654328;
+
+// PIN SERVO
+#define SERVO_PIN 18
+
+// POSISI SERVO
+#define POS_TUTUP 0
+#define POS_BUKA 90
+
+// JADWAL PAGI
+const int JAM_PAGI = 8;
+const int MENIT_PAGI = 0;
+
+// JADWAL SORE
+const int JAM_SORE = 16;
+const int MENIT_SORE = 0;
+
+// DURASI PINTU TERBUKA
+const unsigned long DURASI_BUKA = 1000;
+
+Servo servoPakan;
+BlynkTimer timer;
+Preferences penyimpanan;
+
+bool sedangMemberiPakan = false;
+unsigned long waktuMulaiPakan = 0;
+
+// Memulai proses pemberian pakan
+bool beriPakan() {
+  if (sedangMemberiPakan) {
+    Serial.println("Servo sedang bekerja.");
+    return false;
+  }
+
+  Serial.println("Pakan sedang diberikan...");
+
+  servoPakan.write(POS_BUKA);
+  waktuMulaiPakan = millis();
+  sedangMemberiPakan = true;
+
+  return true;
+}
+
+// Menutup pintu setelah durasi selesai
+void prosesServo() {
+  if (sedangMemberiPakan &&
+      millis() - waktuMulaiPakan >= DURASI_BUKA) {
+
+    servoPakan.write(POS_TUTUP);
+    sedangMemberiPakan = false;
+
+    Serial.println("Pemberian pakan selesai.");
+  }
+}
+
+// Tombol manual Blynk V0
+BLYNK_WRITE(V0) {
+  int tombol = param.asInt();
+
+  if (tombol == 1) {
+    beriPakan();
+  }
+}
+
+// Pemeriksaan jadwal otomatis
+void cekJadwal() {
+  struct tm waktu;
+
+  if (!getLocalTime(&waktu, 100)) {
+    return;
+  }
+
+  int tanggal =
+    (waktu.tm_year + 1900) * 400 +
+    waktu.tm_yday;
+
+  int pagiTerakhir =
+    penyimpanan.getInt("pagi", -1);
+
+  int soreTerakhir =
+    penyimpanan.getInt("sore", -1);
+
+  // JADWAL PAGI
+  if (waktu.tm_hour == JAM_PAGI &&
+      waktu.tm_min == MENIT_PAGI &&
+      pagiTerakhir != tanggal) {
+
+    if (beriPakan()) {
+      penyimpanan.putInt("pagi", tanggal);
+    }
+  }
+
+  // JADWAL SORE
+  if (waktu.tm_hour == JAM_SORE &&
+      waktu.tm_min == MENIT_SORE &&
+      soreTerakhir != tanggal) {
+
+    if (beriPakan()) {
+      penyimpanan.putInt("sore", tanggal);
+    }
+  }
+}
+
+void setup() {
+  Serial.begin(115200);
+
+  // Menyiapkan penyimpanan jadwal
+  penyimpanan.begin("jadwal", false);
+
+  // Menyiapkan servo
+  servoPakan.setPeriodHertz(50);
+  servoPakan.attach(SERVO_PIN, 500, 2400);
+  servoPakan.write(POS_TUTUP);
+
+  Serial.println("Automatic Fish Feeder");
+  Serial.println("Menghubungkan WiFi...");
+
+  // Menghubungkan WiFi dan Blynk
+  Blynk.begin(
+    BLYNK_AUTH_TOKEN,
+    ssid,
+    pass
+  );
+
+  // Waktu Indonesia Barat
+  configTime(
+    7 * 3600,
+    0,
+    "pool.ntp.org",
+    "time.google.com"
+  );
+
+  Serial.println("Sistem berhasil dijalankan!");
+
+  // Cek jadwal setiap detik
+  timer.setInterval(1000L, cekJadwal);
+}
+
+void loop() {
+  Blynk.run();
+  timer.run();
+
+  prosesServo();
+}.</code></pre>
+
+      </section>
+
+      <section id="hasil">
+        <span class="number">07 / DOKUMENTASI</span>
+        <h2>Hasil Karya</h2>
+        <p>Berikut merupakan dokumentasi hasil perakitan dan pengujian alat.</p>
+        <div class="gallery">
+          <div class="gallery-item">
+            <img
+              src="img/projek.jpeg"
+              style="width: 321px; height: 402px"
+              alt="Hasil Proyek IoT"
+            />
+            <h3>Hasil Proyek</h3>
+            <p>Dokumentasi alat pakan ikan otomatis.</p>
+          </div>
+          <div class="video-container">
+
+    <h3>Video Demonstrasi Proyek</h3>
+
+
+<div class="gallery-item">
+          <video controls>
+            <source src="mp4/projek.mp4" type="video/mp4" />
+            Browser tidak mendukung video.
+          </video>
+          <h3>Video Proyek IoT</h3>
+        </div>
+
+</div>
+        </div>
+      </section>
+
+      <section id="anggota">
+        <span class="number">08 / IDENTITAS KELOMPOK</span>
+        <h2>Nama Anggota Kelompok</h2>
+        <div class="member">
+          <p><strong>Nama Kelompok:</strong> [Isi nama kelompok]</p>
+          <p><strong>Anggota:</strong></p>
+          <ol>
+            <li>DIKI MAHARDIKA</li>
+            <li>ALVARO BAZILY O</li>
+            <li>AYUNDA DINAR M</li>
+            <li>ARDIN RENATA A</li>
+          </ol>
+          <p><strong>Kelas:</strong> XI TKJ B</p>
+          <p><strong>Sekolah:</strong> SMK PGRI 1 Ngawi</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <strong>Dokumentasi Proyek IoT — Pakan Ikan Otomatis</strong>
+      <p>XI TKJ B · SMK PGRI 1 Ngawi</p>
+    </footer>
+  </body>
+</html>
